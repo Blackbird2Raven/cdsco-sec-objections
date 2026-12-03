@@ -1,0 +1,76 @@
+# cdsco-sec-objections
+
+A small, **zero-dependency** command-line lookup over **India's CDSCO Subject Expert
+Committee (SEC) decisions** — what the committee approved, queried, deferred or
+rejected, and the objections it raised — built from the committees' **public
+meeting minutes**.
+
+Every clinical-trial and new-drug application in India goes before a CDSCO SEC. The
+committees' recommendations are public, patterned and predictable — but scattered
+across hundreds of unsearchable PDFs. This tool makes that record greppable from a
+terminal, and each result links back to the original CDSCO minute.
+
+> **This repo ships a 2025 sample (~1,100 decisions).** The full multi-year record,
+> updated weekly with the committee's verbatim wording, is browsable free — no account,
+> no upload: **https://yantika.com/explorer.html**
+
+## Install
+
+No dependencies. Python 3.8+.
+
+```bash
+git clone https://github.com/Blackbird2Raven/cdsco-sec-objections
+cd cdsco-sec-objections
+python cdsco_sec.py --stats
+```
+
+## Usage
+
+```bash
+# dataset summary (counts, date range, top objections)
+python cdsco_sec.py --stats
+
+# decisions in one area with a given outcome
+python cdsco_sec.py --area Oncology --outcome rejected_or_not_recommended
+
+# everything where the committee asked for Indian/local data
+python cdsco_sec.py --objection indian_representation_local_data --limit 5
+
+# by sponsor, as JSON
+python cdsco_sec.py --sponsor "Dr. Reddy" --json
+
+# free-text over drug/proposal + summary
+python cdsco_sec.py --text pembrolizumab
+```
+
+Outcomes: `approved`, `approved_with_conditions`, `further_information_required`,
+`deferred_or_other`, `rejected_or_not_recommended`, `insufficient_text`.
+
+Objection type keys are listed in [`objection_taxonomy.json`](objection_taxonomy.json)
+(with definitions and frequencies).
+
+## Data
+
+- `cdsco_sec_decisions.jsonl` — one decision per line (sponsor, drug, date, area,
+  outcome, objection types, a short recommendation excerpt, and the source PDF URL).
+- `objection_taxonomy.json` — the 14 objection categories, plain-language
+  definitions, and how often each appears.
+
+The full dataset (CSV + JSONL + dataset card) is also published on
+[Hugging Face](https://huggingface.co/) and [Kaggle](https://www.kaggle.com/)
+(search "Yantika CDSCO SEC").
+
+## Provenance & limitations
+
+Underlying facts (decisions, sponsors, dates, recommendation text) are from **public
+CDSCO SEC minutes**. The **labels, summaries and objection taxonomy are analysis by
+[Yantika](https://yantika.com/)**, produced by AI models and quote-checked against the
+source text. This is **not** an official or national statistic, and **not** regulatory
+or legal advice. Not affiliated with CDSCO or ICMR. One decision can carry several
+objection types; `insufficient_text` marks minutes too terse to classify.
+
+## License
+
+The Yantika-added layer (labels, summaries, taxonomy) is **CC BY 4.0** — use it freely
+with attribution and a link to https://yantika.com/. The underlying minutes are public
+records of the Government of India. See [LICENSE](LICENSE).

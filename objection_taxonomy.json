@@ -1,0 +1,100 @@
+[
+  {
+    "objection_type": "additional_clinical_data_required",
+    "label": "Additional clinical data required",
+    "definition": "The committee wants results or reports from other studies (Phase III, bioequivalence, pharmacokinetic, published data) before it decides.",
+    "decisions": 148,
+    "share_pct": 13.6
+  },
+  {
+    "objection_type": "post_approval_commitment",
+    "label": "Post-approval commitment",
+    "definition": "The committee ties its recommendation to a later commitment: a Phase IV study, post-marketing surveillance, periodic safety reports, or a later study report.",
+    "decisions": 141,
+    "share_pct": 13.0
+  },
+  {
+    "objection_type": "protocol_design_control_arm",
+    "label": "Protocol design and control arm",
+    "definition": "The committee questions how the study is built: the comparator or control arm, blinding, randomisation, duration, or the justification for the dose.",
+    "decisions": 127,
+    "share_pct": 11.7
+  },
+  {
+    "objection_type": "sample_size_statistics",
+    "label": "Sample size and statistics",
+    "definition": "The committee asks for a different or better-justified sample size, power calculation, or statistical analysis plan.",
+    "decisions": 57,
+    "share_pct": 5.2
+  },
+  {
+    "objection_type": "safety_monitoring_dsmb",
+    "label": "Safety monitoring and DSMB",
+    "definition": "The committee asks for stronger safety oversight: a DSMB, adverse-event handling, stopping rules, or additional safety data.",
+    "decisions": 57,
+    "share_pct": 5.2
+  },
+  {
+    "objection_type": "endpoint_selection",
+    "label": "Endpoint selection",
+    "definition": "The committee questions the choice, definition or maturity of the primary or secondary endpoints.",
+    "decisions": 52,
+    "share_pct": 4.8
+  },
+  {
+    "objection_type": "site_suitability_geography",
+    "label": "Site suitability and geography",
+    "definition": "The committee comments on the number, type or geographic spread of trial sites, including the mix of government and private sites.",
+    "decisions": 44,
+    "share_pct": 4.0
+  },
+  {
+    "objection_type": "indian_representation_local_data",
+    "label": "Indian representation and local data",
+    "definition": "The committee asks for Indian patients, Indian subgroup data, or a local trial before it will recommend the proposal.",
+    "decisions": 44,
+    "share_pct": 4.0
+  },
+  {
+    "objection_type": "labelling_prescribing_information",
+    "label": "Labelling and prescribing information",
+    "definition": "The committee asks for changes to the package insert, prescribing information or label claims, or restricts the indication or prescriber.",
+    "decisions": 40,
+    "share_pct": 3.7
+  },
+  {
+    "objection_type": "regulatory_status_elsewhere",
+    "label": "Regulatory status elsewhere",
+    "definition": "The committee asks for the approval or marketing status of the product in other countries.",
+    "decisions": 30,
+    "share_pct": 2.8
+  },
+  {
+    "objection_type": "cmc_quality",
+    "label": "CMC and quality",
+    "definition": "The committee asks about manufacturing, quality, stability, specifications or test validation of the product.",
+    "decisions": 20,
+    "share_pct": 1.8
+  },
+  {
+    "objection_type": "investigator_qualification",
+    "label": "Investigator qualification",
+    "definition": "The committee asks who the investigators are or whether their qualifications and experience are adequate.",
+    "decisions": 19,
+    "share_pct": 1.7
+  },
+  {
+    "objection_type": "post_trial_access",
+    "label": "Post-trial access",
+    "definition": "The committee asks how trial participants will keep access to the product after the study ends.",
+    "decisions": 12,
+    "share_pct": 1.1
+  },
+  {
+    "objection_type": "informed_consent",
+    "label": "Informed consent",
+    "definition": "The committee asks for changes to the consent form or the consent process.",
+    "decisions": 2,
+    "share_pct": 0.2
+  }
+]
