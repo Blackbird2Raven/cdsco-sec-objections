@@ -1,5 +1,7 @@
 # cdsco-sec-objections
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24899415.svg)](https://doi.org/10.5281/zenodo.24899415)
+
 A small, **zero-dependency** command-line lookup over **India's CDSCO Subject Expert
 Committee (SEC) decisions** — what the committee approved, queried, deferred or
 rejected, and the objections it raised — built from the committees' **public
@@ -68,6 +70,10 @@ CDSCO SEC minutes**. The **labels, summaries and objection taxonomy are analysis
 source text. This is **not** an official or national statistic, and **not** regulatory
 or legal advice. Not affiliated with CDSCO or ICMR. One decision can carry several
 objection types; `insufficient_text` marks minutes too terse to classify.
+
+## Citation
+
+Yantika (2026). *CDSCO Subject Expert Committee decisions and objections, India (2025 sample).* Zenodo. https://doi.org/10.5281/zenodo.24899415
 
 ## License
 
