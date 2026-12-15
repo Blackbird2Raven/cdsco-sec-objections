@@ -16,6 +16,23 @@ terminal, and each result links back to the original CDSCO minute.
 > updated weekly with the committee's verbatim wording, is browsable free — no account,
 > no upload: **https://yantika.com/explorer.html**
 
+## By therapeutic area
+
+For each area, what the SEC most often asks for (with the committee's own words) and where industry trials ran in India (sites, states and ethics committees from CTRI):
+
+- [Oncology](https://yantika.com/readiness/oncology.html)
+- [Vaccines](https://yantika.com/readiness/vaccine.html)
+- [Diabetes and endocrine](https://yantika.com/readiness/diabetes-and-endocrine.html)
+- [Cardiology and renal](https://yantika.com/readiness/cardiology-and-renal.html)
+- [Neurology and psychiatry](https://yantika.com/readiness/neurology-and-psychiatry.html)
+- [Infectious disease](https://yantika.com/readiness/infectious-disease.html)
+- [Respiratory](https://yantika.com/readiness/respiratory.html)
+- [Gastroenterology and hepatology](https://yantika.com/readiness/gastroenterology-and-hepatology.html)
+- [Pain and rheumatology](https://yantika.com/readiness/pain-and-rheumatology.html)
+- [Dermatology](https://yantika.com/readiness/dermatology.html)
+- [Women's health and urology](https://yantika.com/readiness/womens-health-and-urology.html)
+- [Ophthalmology](https://yantika.com/readiness/ophthalmology.html)
+
 ## Install
 
 No dependencies. Python 3.8+.
