@@ -16,6 +16,15 @@ terminal, and each result links back to the original CDSCO minute.
 > updated weekly with the committee's verbatim wording, is browsable free — no account,
 > no upload: **https://yantika.com/explorer.html**
 
+## Findings from the full record
+- [What objections does CDSCO raise most often?](https://yantika.com/resources/most-common-cdsco-objections.html):
+  objection types ranked by how many SEC decisions raise them, with the committee's own wording.
+- [Does CDSCO reject clinical trials in India?](https://yantika.com/resources/does-cdsco-reject-clinical-trials.html):
+  how SEC decisions break down by outcome (approved, approved with conditions, sent back,
+  deferred, not recommended).
+
+Both pages are computed from the full multi-year record and updated as new minutes are published.
+
 ## By therapeutic area
 
 For each area, what the SEC most often asks for (with the committee's own words) and where industry trials ran in India (sites, states and ethics committees from CTRI):
